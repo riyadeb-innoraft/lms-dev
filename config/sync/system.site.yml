@@ -2,13 +2,13 @@ _core:
   default_config_hash: 8Dt5RwcCjBWPI26uQwNdylRsMslnf_lXx8DlHKso6BQ
 langcode: en
 uuid: 5e673774-a6da-4384-bc73-a05430e679a2
-name: 'Drush Site-Install'
-mail: admin@example.com
-slogan: ''
+name: 'Drupal Training'
+mail: rdeb.megha@gmail.com
+slogan: 'The best place to understand Drupal concepts'
 page:
-  403: ''
-  404: ''
-  front: /admin/welcome
+  403: /403-access-denied
+  404: /404-not-found
+  front: /home
 weight_select_max: 100
 default_langcode: en
 mail_notification: null
