@@ -3,7 +3,7 @@ _core:
 langcode: en
 uuid: 5e673774-a6da-4384-bc73-a05430e679a2
 name: 'Drupal Training'
-mail: rdeb.megha@gmail.com
+mail: admin@admin.com
 slogan: 'The best place to understand Drupal concepts'
 page:
   403: /403-access-denied
