@@ -8,7 +8,7 @@ slogan: 'The best place to understand Drupal concepts'
 page:
   403: /403-access-denied
   404: /404-not-found
-  front: /home
+  front: /about_us
 weight_select_max: 100
 default_langcode: en
 mail_notification: null
