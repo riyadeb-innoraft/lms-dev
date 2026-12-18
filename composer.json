@@ -17,6 +17,7 @@
     "require": {
         "composer/installers": "^2.3",
         "drupal/admin_toolbar": "^3.8",
+        "drupal/bootstrap": "^5.0",
         "drupal/core-composer-scaffold": "^11.5",
         "drupal/core-project-message": "^11.5",
         "drupal/core-recipe-unpack": "^11.5",
