@@ -1,0 +1,26 @@
+uuid: 9cf8db8c-620e-4ec4-af90-5ede0b3e4328
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_body_with_summary
+    - filter.format.basic_html
+    - node.type.page
+  module:
+    - text
+id: node.page.field_body_with_summary
+field_name: field_body_with_summary
+entity_type: node
+bundle: page
+label: 'Body with summary'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+  display_summary: 0
+  required_summary: 0
+field_type: text_with_summary
