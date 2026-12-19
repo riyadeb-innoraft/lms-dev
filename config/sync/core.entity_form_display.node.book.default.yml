@@ -1,0 +1,55 @@
+uuid: dc62f92f-3030-4e00-b1f6-d4b3958f0c99
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.book.field_body
+    - field.field.node.book.field_number
+    - node.type.book
+  module:
+    - path
+id: node.book.default
+targetEntityType: node
+bundle: book
+mode: default
+content:
+  field_body:
+    type: string_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 1
+      placeholder: ''
+    third_party_settings: {  }
+  field_number:
+    type: number
+    weight: 1
+    region: content
+    settings:
+      placeholder: '123'
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: options_buttons
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  promote: true
+  sticky: true
+  uid: true

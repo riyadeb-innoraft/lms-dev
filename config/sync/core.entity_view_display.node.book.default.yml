@@ -1,0 +1,36 @@
+uuid: 0af0d0c8-9071-4c32-be8a-5b8a8b5dffd2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.book.field_body
+    - field.field.node.book.field_number
+    - node.type.book
+  module:
+    - file
+    - user
+id: node.book.default
+targetEntityType: node
+bundle: book
+mode: default
+content:
+  field_body:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_number:
+    type: file_size
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }
