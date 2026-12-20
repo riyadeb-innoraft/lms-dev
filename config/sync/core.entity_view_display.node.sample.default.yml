@@ -1,0 +1,36 @@
+uuid: 9030bb9c-7786-494a-b26c-3cbed95a9a0e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.sample.field_article_reference
+    - field.field.node.sample.field_body
+    - node.type.sample
+  module:
+    - user
+id: node.sample.default
+targetEntityType: node
+bundle: sample
+mode: default
+content:
+  field_article_reference:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_body:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }
