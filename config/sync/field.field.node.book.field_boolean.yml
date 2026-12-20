@@ -1,0 +1,21 @@
+uuid: 84e580ea-98c1-435c-94d9-f502efaeb2cc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_boolean
+    - node.type.book
+id: node.book.field_boolean
+field_name: field_boolean
+entity_type: node
+bundle: book
+label: Boolean
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

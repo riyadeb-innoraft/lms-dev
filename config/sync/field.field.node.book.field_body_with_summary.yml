@@ -1,0 +1,24 @@
+uuid: 26dadcef-6be4-4efe-9ddd-28bba505e513
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_body_with_summary
+    - node.type.book
+  module:
+    - text
+id: node.book.field_body_with_summary
+field_name: field_body_with_summary
+entity_type: node
+bundle: book
+label: 'Body with summary'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+  display_summary: 0
+  required_summary: 0
+field_type: text_with_summary
