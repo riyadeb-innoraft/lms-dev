@@ -1,0 +1,124 @@
+uuid: dc62f92f-3030-4e00-b1f6-d4b3958f0c99
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.book.field_body
+    - field.field.node.book.field_body_with_summary
+    - field.field.node.book.field_boolean
+    - field.field.node.book.field_date_time
+    - field.field.node.book.field_email
+    - field.field.node.book.field_link
+    - field.field.node.book.field_number
+    - field.field.node.book.field_reference
+    - field.field.node.book.field_select
+    - field.field.node.book.field_upload
+    - image.style.thumbnail
+    - node.type.book
+  module:
+    - datetime
+    - image
+    - link
+    - path
+    - text
+id: node.book.default
+targetEntityType: node
+bundle: book
+mode: default
+content:
+  field_body_with_summary:
+    type: text_textarea_with_summary
+    weight: 2
+    region: content
+    settings:
+      rows: '9'
+      summary_rows: '3'
+      placeholder: ''
+      show_summary: false
+    third_party_settings: {  }
+  field_boolean:
+    type: boolean_checkbox
+    weight: 9
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_date_time:
+    type: datetime_default
+    weight: 8
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_email:
+    type: email_default
+    weight: 10
+    region: content
+    settings:
+      placeholder: ''
+      size: 60
+    third_party_settings: {  }
+  field_link:
+    type: link_default
+    weight: 11
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_number:
+    type: number
+    weight: 1
+    region: content
+    settings:
+      placeholder: '123'
+    third_party_settings: {  }
+  field_reference:
+    type: entity_reference_autocomplete
+    weight: 5
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_select:
+    type: options_select
+    weight: 7
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_upload:
+    type: image_image
+    weight: 6
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: options_buttons
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  field_body: true
+  promote: true
+  sticky: true
+  uid: true

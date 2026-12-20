@@ -1,0 +1,27 @@
+uuid: 792f6747-5f2f-4933-bc8f-04ec3ed32bf1
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_select
+field_name: field_select
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: apple
+      label: Apple
+    -
+      value: mango
+      label: Mango
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false
