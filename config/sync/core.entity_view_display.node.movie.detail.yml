@@ -1,0 +1,20 @@
+uuid: 348ddf83-0095-42fd-bb56-195991c7f1cd
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.detail
+    - node.type.movie
+  module:
+    - user
+id: node.movie.detail
+targetEntityType: node
+bundle: movie
+mode: detail
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

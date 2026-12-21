@@ -1,0 +1,25 @@
+uuid: 196c37f4-56dc-431c-b049-893d3d54cb72
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.preview
+    - node.type.movie
+  module:
+    - layout_builder
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+id: node.movie.preview
+targetEntityType: node
+bundle: movie
+mode: preview
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }
