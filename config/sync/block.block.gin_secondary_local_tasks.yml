@@ -8,8 +8,8 @@ _core:
   default_config_hash: BCWhood0xXFQYqxFgL1spXdb9KeIuXH1YvTdjIEedDg
 id: gin_secondary_local_tasks
 theme: gin
-region: pre_content
-weight: 0
+region: help
+weight: -3
 provider: null
 plugin: local_tasks_block
 settings:
