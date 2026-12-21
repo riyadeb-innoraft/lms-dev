@@ -1,0 +1,36 @@
+uuid: cb1219a9-2de4-437b-8f9f-c928116e7a3b
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:5856e8b8-d896-4107-922f-571531d1c36a'
+  module:
+    - block_content
+    - system
+    - user
+  theme:
+    - gin
+id: gin_adminonlyblock
+theme: gin
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:5856e8b8-d896-4107-922f-571531d1c36a'
+settings:
+  id: 'block_content:5856e8b8-d896-4107-922f-571531d1c36a'
+  label: 'Admin Only Block'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /node/16
+  user_role:
+    id: user_role
+    negate: false
+    context_mapping:
+      user: '@user.current_user_context:current_user'
+    roles:
+      administrator: administrator

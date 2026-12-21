@@ -1,0 +1,18 @@
+uuid: f38f66b1-3f4d-4ff4-9d45-dc6c14ecf688
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: Articles
+type: articles
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

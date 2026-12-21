@@ -1,0 +1,28 @@
+uuid: aff5361c-7bc2-4b97-93a5-7893d8ccfa26
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:c6f0d5b5-e9d7-44dc-b8fa-a6cf6aeea8b5'
+  module:
+    - block_content
+    - system
+  theme:
+    - gin
+id: gin_nonarticleblock
+theme: gin
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:c6f0d5b5-e9d7-44dc-b8fa-a6cf6aeea8b5'
+settings:
+  id: 'block_content:c6f0d5b5-e9d7-44dc-b8fa-a6cf6aeea8b5'
+  label: 'Non Article Block '
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: '/articles/*'

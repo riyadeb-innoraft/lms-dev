@@ -1,0 +1,28 @@
+uuid: 0fb93052-6510-4330-a0c8-4dda43f5b9eb
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:ec294012-9e91-4642-809d-a39121c4133f'
+  module:
+    - block_content
+    - system
+  theme:
+    - gin
+id: gin_homepageblock
+theme: gin
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:ec294012-9e91-4642-809d-a39121c4133f'
+settings:
+  id: 'block_content:ec294012-9e91-4642-809d-a39121c4133f'
+  label: 'Homepage Block'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '<front>'
