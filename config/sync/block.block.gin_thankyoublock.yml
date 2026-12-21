@@ -1,0 +1,31 @@
+uuid: 2a517f6f-dfad-4471-b716-442108096933
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:page_block:b9038c61-3867-46d6-8842-2c8daf9cab15'
+  module:
+    - block_content
+    - node
+  theme:
+    - gin
+id: gin_thankyoublock
+theme: gin
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:b9038c61-3867-46d6-8842-2c8daf9cab15'
+settings:
+  id: 'block_content:b9038c61-3867-46d6-8842-2c8daf9cab15'
+  label: 'Thank you Block'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'
+    bundles:
+      articles: articles

@@ -1,0 +1,27 @@
+uuid: 39ef9ed9-d897-4e46-bc35-89dc9819288c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.general_page.field_page_description
+    - node.type.general_page
+  module:
+    - user
+id: node.general_page.default
+targetEntityType: node
+bundle: general_page
+mode: default
+content:
+  field_page_description:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

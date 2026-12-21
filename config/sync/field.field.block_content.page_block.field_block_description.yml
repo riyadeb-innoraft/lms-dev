@@ -1,0 +1,22 @@
+uuid: dbb98bc6-09c8-4874-ac21-ea49d5cbde71
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.page_block
+    - field.storage.block_content.field_block_description
+  module:
+    - text
+id: block_content.page_block.field_block_description
+field_name: field_block_description
+entity_type: block_content
+bundle: page_block
+label: 'Block Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

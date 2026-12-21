@@ -1,0 +1,31 @@
+uuid: 3afd5847-eb52-4784-96a6-81d8655ac4cb
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:e02d35ac-f478-40ba-abda-2de6e559fb4e'
+  module:
+    - block_content
+    - node
+  theme:
+    - gin
+id: gin_articleblock
+theme: gin
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:e02d35ac-f478-40ba-abda-2de6e559fb4e'
+settings:
+  id: 'block_content:e02d35ac-f478-40ba-abda-2de6e559fb4e'
+  label: 'Article Block'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'
+    bundles:
+      articles: articles
