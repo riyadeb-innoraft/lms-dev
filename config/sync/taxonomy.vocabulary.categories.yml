@@ -1,0 +1,9 @@
+uuid: 3f4655ff-f1b5-4238-aacf-a1315043ebbe
+langcode: en
+status: true
+dependencies: {  }
+name: Categories
+vid: categories
+description: null
+weight: 0
+new_revision: false
