@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - field.field.user.user.field_middle_name
     - field.field.user.user.user_picture
     - image.style.thumbnail
   module:
@@ -15,6 +16,15 @@ targetEntityType: user
 bundle: user
 mode: default
 content:
+  field_middle_name:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 1
+    region: content
   user_picture:
     type: image
     label: hidden
