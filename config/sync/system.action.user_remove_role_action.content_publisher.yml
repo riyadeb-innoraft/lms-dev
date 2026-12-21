@@ -1,0 +1,14 @@
+uuid: b950d918-dfe4-41b8-8630-4d7154ade0d5
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.content_publisher
+  module:
+    - user
+id: user_remove_role_action.content_publisher
+label: 'Remove the content Publisher role from the selected users'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: content_publisher

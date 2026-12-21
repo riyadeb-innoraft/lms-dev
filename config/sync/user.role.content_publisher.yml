@@ -1,0 +1,15 @@
+uuid: 99d109ba-6deb-4159-bebc-abba40b7b924
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.basic_page
+  module:
+    - node
+id: content_publisher
+label: 'Content Publisher'
+weight: 4
+is_admin: false
+permissions:
+  - 'create basic_page content'
+  - 'edit own basic_page content'
