@@ -1,0 +1,28 @@
+uuid: 6f0c9b70-92a7-4e98-b864-bbd67dbfe5a8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.page.field_body_with_summary
+    - node.type.page
+  module:
+    - text
+    - user
+id: node.page.default
+targetEntityType: node
+bundle: page
+mode: default
+content:
+  field_body_with_summary:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }
