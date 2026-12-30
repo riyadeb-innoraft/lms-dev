@@ -1,0 +1,11 @@
+uuid: 9dc4f943-3d39-4bc8-b174-2c8dd2dd92d6
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.compact_form
+label: 'Compact form'
+description: null
+targetEntityType: node
+cache: true

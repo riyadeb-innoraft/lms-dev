@@ -1,0 +1,11 @@
+uuid: 4f724ee8-22fe-4362-afc6-6254ee7c9441
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.detailed_form
+label: 'Detailed form'
+description: null
+targetEntityType: node
+cache: true

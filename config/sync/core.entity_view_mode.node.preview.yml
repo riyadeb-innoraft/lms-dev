@@ -1,0 +1,11 @@
+uuid: 82016bde-33e5-4878-b0b1-9de05e86da52
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.preview
+label: Preview
+description: null
+targetEntityType: node
+cache: true
