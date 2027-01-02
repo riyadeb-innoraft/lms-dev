@@ -1,0 +1,8 @@
+uuid: daf120e3-884e-405c-b6ad-29f477ff5a66
+langcode: en
+status: true
+dependencies: {  }
+id: page_block
+label: 'Page Block'
+revision: false
+description: null

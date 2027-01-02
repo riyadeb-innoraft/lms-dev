@@ -1,0 +1,27 @@
+uuid: 9a1fefa8-81ef-4774-b91c-057b48e3e140
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.articles.field_articles_description
+    - node.type.articles
+  module:
+    - user
+id: node.articles.default
+targetEntityType: node
+bundle: articles
+mode: default
+content:
+  field_articles_description:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

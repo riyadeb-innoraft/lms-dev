@@ -1,0 +1,28 @@
+uuid: 8e529554-3c86-4cf3-a14d-112c9ba43aee
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:219c0133-cba3-4377-a7c8-4e9b51d499cf'
+  module:
+    - block_content
+    - system
+  theme:
+    - gin
+id: gin_specificpageblock
+theme: gin
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:219c0133-cba3-4377-a7c8-4e9b51d499cf'
+settings:
+  id: 'block_content:219c0133-cba3-4377-a7c8-4e9b51d499cf'
+  label: 'Specific Page Block'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /node/16
